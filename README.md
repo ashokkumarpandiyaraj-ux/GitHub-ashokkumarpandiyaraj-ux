@@ -1,45 +1,69 @@
-# GitHub-ashokkumarpandiyaraj-ux
+=# 👋 Hi, I'm Ashok
 
-# 👋 Hi, I'm Ashok
-
-🎓 1st Year ECE Student  
-💻 Learning C & Python  
-🚀 Passionate about coding, building projects, and exploring technology
-
----
-
-## 🧠 Currently Learning
-- C Programming (Basics & Problem Solving)  
-- Python (Beginner to Intermediate)  
-- Electronics & Communication Concepts  
-
----
+🎓 2nd Year Electronics & Communication Engineering Student  
+💻 Embedded Systems | IoT | AI Integration | Software Development  
+🚀 Building practical hardware + software projects
 
 ## 🛠️ Skills
-- 💡 C Programming (Beginner)  
-- 🐍 Python (Beginner)  
-- 📦 Git & GitHub  
-- 💻 Basic Kivy GUI Development  
 
----
+### Programming
+- C 
+- Python
+- Java
+- Postgresql
 
-## 📌 Projects
-- 🤖 **MAX Voice Assistant** – Python assistant with AI, speech recognition, and GUI  
-- 🧮 Mini Python projects – Number Guessing, Calculator, etc.  
+### Embedded & IoT
+- ESP32
+- Arduino
+- Sensors & Actuators
+- IoT Systems
+- Serial Communication
 
----
+### Web & Software
+- React
+- Vite
+- Tailwind CSS
+- Supabase
+- Git & GitHub
+
+
+## 🚀 Featured Projects
+
+### 🔧 FaultHunter
+Gamified electronics learning platform integrating a web application
+with ESP32 hardware for real-world circuit verification.
+
+### 🔋 CellSense
+Battery health and impedance measurement system for EV battery
+diagnostics.
+
+### 💧 IV Bottle Monitoring System
+IoT-based IV monitoring system using ESP32, load cell, sensors,
+alerts and a digital-twin dashboard.
+
+### 🤖 A.S.H.O.K ( An Autonomous Smart Human Computer Operational Kernel)
+Python-based personal assistant with automation, reminders,
+alarms and AI capabilities,desktop control .
+
+## 🔭 Currently Working On
+
+- CellSense
+- Embedded Systems
+- AI + Electronics
+- Data Structures & Algorithms
 
 ## 🎯 Goals
-- Build practical Python and C projects  
-- Improve programming and problem-solving skills  
-- Learn AI integration and electronics applications  
 
----
+- Become strong in Embedded Systems and ECE core technologies
+- Build practical hardware-software systems
+- Improve C, Python and problem-solving
+- Explore AI applications in electronics
 
 ## 📫 Connect With Me
-- GitHub: [https://github.com/your-username](https://github.com/your-username)  
-- Email: your-email@example.com  
+
+- GitHub: https://github.com/ashokkumarpandiyaraj-ux
+- Email: ashokkumarpandiyaraj@gmail.com
 
 ---
 
-⭐ *"Learn. Build. Improve."*
+⭐ Learn. Build. Improve.
